@@ -1,0 +1,40 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Users can read and write their own user document
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Users can read and write their own chat messages
+    match /chat/{userId}/messages/{messageId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Users can read and write their own recommendations/plans
+    match /recommendations/{userId}/plans/{planId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Users can read and write their own badges
+    match /badges/{userId}/{badgeId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Public collections - anyone can read
+    match /careerPaths/{careerId} {
+      allow read: if true;
+      allow write: if false; // Only admins can write (via admin panel)
+    }
+    
+    match /opportunities/{opportunityId} {
+      allow read: if true;
+      allow write: if false; // Only admins can write (via admin panel)
+    }
+    
+    // Admin collection for managing content
+    match /admin/{document=**} {
+      allow read, write: if false; // Disabled for now, enable with admin auth later
+    }
+  }
+}

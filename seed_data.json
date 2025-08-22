@@ -1,0 +1,123 @@
+{
+    "careerPaths": [
+        {
+            "id": "data-science",
+            "title": "Data Science",
+            "description": "Analyze complex data to help organizations make better decisions",
+            "typicalRoles": [
+                "Data Scientist",
+                "Data Analyst",
+                "Machine Learning Engineer",
+                "Business Intelligence Analyst"
+            ],
+            "requiredSkills": [
+                "Python",
+                "Statistics",
+                "SQL",
+                "Machine Learning",
+                "Data Visualization"
+            ],
+            "recommendedCourses": [
+                {
+                    "id": "python-basics",
+                    "title": "Python for Data Science",
+                    "provider": "Coursera",
+                    "link": "https://coursera.org/python-data-science"
+                },
+                {
+                    "id": "stats-fundamentals",
+                    "title": "Statistics for Data Science",
+                    "provider": "edX",
+                    "link": "https://edx.org/stats-data-science"
+                }
+            ]
+        },
+        {
+            "id": "software-engineering",
+            "title": "Software Engineering",
+            "description": "Design, develop, and maintain software applications",
+            "typicalRoles": [
+                "Software Engineer",
+                "Full Stack Developer",
+                "Mobile App Developer",
+                "DevOps Engineer"
+            ],
+            "requiredSkills": [
+                "Programming Languages",
+                "Data Structures",
+                "Algorithms",
+                "Version Control",
+                "Software Design"
+            ],
+            "recommendedCourses": [
+                {
+                    "id": "cs-fundamentals",
+                    "title": "Computer Science Fundamentals",
+                    "provider": "MIT OpenCourseWare",
+                    "link": "https://ocw.mit.edu/cs-fundamentals"
+                }
+            ]
+        },
+        {
+            "id": "product-management",
+            "title": "Product Management",
+            "description": "Lead product strategy and development from conception to launch",
+            "typicalRoles": [
+                "Product Manager",
+                "Product Owner",
+                "Product Analyst",
+                "Technical Product Manager"
+            ],
+            "requiredSkills": [
+                "Product Strategy",
+                "User Research",
+                "Data Analysis",
+                "Agile Methodologies",
+                "Stakeholder Management"
+            ],
+            "recommendedCourses": [
+                {
+                    "id": "product-strategy",
+                    "title": "Product Strategy and Management",
+                    "provider": "Udemy",
+                    "link": "https://udemy.com/product-strategy"
+                }
+            ]
+        }
+    ],
+    "opportunities": [
+        {
+            "id": "internship-1",
+            "title": "Data Science Intern",
+            "source": "TechCorp Nigeria",
+            "type": "internship",
+            "region": "Lagos",
+            "deadline": "2024-12-31",
+            "verified": true,
+            "link": "https://techcorp.ng/careers",
+            "description": "Join our data science team and work on real-world projects"
+        },
+        {
+            "id": "siwes-1",
+            "title": "SIWES Placement - Software Development",
+            "source": "InnovateTech Solutions",
+            "type": "siwes",
+            "region": "Abuja",
+            "deadline": "2024-11-30",
+            "verified": true,
+            "link": "https://innovatetech.ng/siwes",
+            "description": "6-month SIWES program in software development"
+        },
+        {
+            "id": "event-1",
+            "title": "Career Fair 2024",
+            "source": "Nigerian Tech Hub",
+            "type": "event",
+            "region": "Multiple Cities",
+            "deadline": "2024-10-15",
+            "verified": true,
+            "link": "https://nigeriatechhub.org/career-fair",
+            "description": "Annual tech career fair with top companies"
+        }
+    ]
+}
